@@ -780,7 +780,7 @@
     </p>
     <div class="contact-row">
       <button class="btn solid" type="button" onclick="openCvModal()">View CV / R&eacute;sum&eacute;</button>
-      <a class="btn ghost" href="assets/Steve_Archuleta_CV_June_2026.pdf" onclick="downloadCv(event)">Download PDF</a>
+      <a class="btn ghost" href="assets/Steve_Archuleta_CV_August_2026.pdf" onclick="downloadCv(event)">Download PDF</a>
     </div>
   </div>
 </section>
@@ -790,7 +790,7 @@
   <div class="cv-modal-inner">
     <div class="cv-modal-head">
       <span class="title">Steve Archuleta &mdash; CV / R&eacute;sum&eacute;</span>
-      <a class="cv-twig" href="assets/Steve_Archuleta_CV_June_2026.pdf" target="_blank" rel="noopener"
+      <a class="cv-twig" href="assets/Steve_Archuleta_CV_August_2026.pdf" target="_blank" rel="noopener"
          title="Open the full CV in a new tab, where every certificate link is clickable">
         <svg width="300" height="40" viewBox="0 0 300 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <text x="36" y="14" font-family="'IBM Plex Mono',monospace" font-size="9" letter-spacing=".6" fill="#3F6B4A">open cv to gracefully verify credentials</text>
@@ -819,11 +819,11 @@
         </svg>
       </a>
       <div class="actions">
-        <a class="btn solid" href="assets/Steve_Archuleta_CV_June_2026.pdf" target="_blank" rel="noopener">Open in New Tab</a>
+        <a class="btn solid" href="assets/Steve_Archuleta_CV_August_2026.pdf" target="_blank" rel="noopener">Open in New Tab</a>
         <button class="cv-modal-close" type="button" onclick="closeCvModal()" aria-label="Close CV viewer">&times;</button>
       </div>
     </div>
-    <iframe src="" data-src="assets/Steve_Archuleta_CV_June_2026.pdf#view=FitH" title="Steve Archuleta CV" id="cvModalFrame"></iframe>
+    <iframe src="" data-src="assets/Steve_Archuleta_CV_August_2026.pdf#view=FitH" title="Steve Archuleta CV" id="cvModalFrame"></iframe>
   </div>
 </div>
 
@@ -914,14 +914,14 @@
   /* ---------- Force a true download (save dialog), not in-browser display ---------- */
   function downloadCv(e){
     e.preventDefault();
-    var url = 'assets/Steve_Archuleta_CV_June_2026.pdf';
+    var url = 'assets/Steve_Archuleta_CV_August_2026.pdf';
     fetch(url)
       .then(function(r){ return r.blob(); })
       .then(function(blob){
         var blobUrl = URL.createObjectURL(blob);
         var a = document.createElement('a');
         a.href = blobUrl;
-        a.download = 'Steve_Archuleta_CV_June_2026.pdf';
+        a.download = 'Steve_Archuleta_CV_August_2026.pdf';
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
